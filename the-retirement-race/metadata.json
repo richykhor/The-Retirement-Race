@@ -1,0 +1,8 @@
+{
+  "name": "Remix: The Retirement Race",
+  "description": "EPF vs. The Stock Market educational dashboard",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
